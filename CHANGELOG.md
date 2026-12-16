@@ -1,5 +1,12 @@
 
 
+## [2.4.2](https://github.com/agence-adeliom/lumberjack-extensions/compare/v2.4.1...v2.4.2) (2026-12-16)
+
+
+### Bug Fixes
+
+* **post-slug:** do not crash when wp_insert_post() omits post_name, ID or post_parent ([#8](https://github.com/agence-adeliom/lumberjack-extensions/issues/8)) ([cfb59bf](https://github.com/agence-adeliom/lumberjack-extensions/commit/cfb59bf00c809a93383585bcc60fb0cd35786afa))
+
 ## [2.4.1](https://github.com/agence-adeliom/lumberjack-extensions/compare/v2.4.0...v2.4.1) (2026-12-16)
 
 # [2.2.0](https://github.com/agence-adeliom/lumberjack-extensions/compare/v2.1.0...v2.2.0) (2022-06-21)
