@@ -1,5 +1,7 @@
 
 
+## [2.4.1](https://github.com/agence-adeliom/lumberjack-extensions/compare/v2.4.0...v2.4.1) (2026-12-16)
+
 # [2.2.0](https://github.com/agence-adeliom/lumberjack-extensions/compare/v2.1.0...v2.2.0) (2022-06-21)
 
 
